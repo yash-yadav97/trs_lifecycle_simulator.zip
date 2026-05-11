@@ -1,0 +1,7 @@
+break_type,date,trade_id,internal_value,counterparty_value,diff,severity,suggested_resolution,age_days,age_bucket
+MISSING_TRADE,2025-12-15,TRS-0003,244.9326243182376,,,HIGH,Confirm trade was sent to counterparty; resend confirm if needed,145,60d+
+MISSING_TRADE,2025-12-16,TRS-0003,237.60412343053036,,,HIGH,Confirm trade was sent to counterparty; resend confirm if needed,144,60d+
+MISSING_TRADE,2025-12-17,TRS-0003,241.81730477910332,,,HIGH,Confirm trade was sent to counterparty; resend confirm if needed,143,60d+
+QTY_MISMATCH,2026-01-05,TRS-0002,6529.535649160889,6534.759277680218,-5.223628519328486,HIGH,Check for missed corporate action adjustment,124,60d+
+DIVIDEND_MISMATCH,2025-12-29,TRS-0001,5402.35307851796,4862.117770666164,540.2353078517963,MEDIUM,Verify ex-date and per-share dividend amount with counterparty,131,60d+
+PRICE_DIFF,2026-04-29,TRS-0001,223.90860423590615,224.0886,0.1799957640938601,MEDIUM,Compare to consolidated tape; agree price source,10,6-15d

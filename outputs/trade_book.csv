@@ -1,0 +1,4 @@
+trade_id,ticker,direction,notional,spread_bps,start_date,end_date,initial_margin_pct,vm_threshold
+TRS-0001,AAPL,long,5000000,50,2025-11-03,2026-05-08,0.1,250000
+TRS-0002,MSFT,long,3000000,40,2025-11-10,2026-05-08,0.1,175000
+TRS-0003,JPM,short,2000000,60,2025-11-17,2026-05-08,0.1,125000
